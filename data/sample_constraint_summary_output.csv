@@ -1,0 +1,15 @@
+constraint_type,constraint_name,used_capacity,available_capacity,unused_capacity,capacity_utilization,is_binding
+production,Sedan Line,700,700,0,1.0,True
+production,Long-Range SUV,850,850,0,1.0,True
+production,Premium SUV,330,330,0,1.0,True
+production,Standard SUV,1180,1180,0,1.0,True
+logistics,Austria,182,230,48,0.791,False
+logistics,France,488,540,52,0.904,False
+logistics,Germany,457,720,263,0.635,False
+logistics,Italy,445,490,45,0.908,False
+logistics,Netherlands,327,340,13,0.962,False
+logistics,Norway,277,330,53,0.839,False
+logistics,Spain,189,440,251,0.43,False
+logistics,Sweden,259,300,41,0.863,False
+logistics,Switzerland,211,250,39,0.844,False
+logistics,United Kingdom,225,520,295,0.433,False

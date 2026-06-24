@@ -1,0 +1,41 @@
+region,vehicle_model,previous_week_plan
+Germany,Standard SUV,196
+Germany,Long-Range SUV,109
+Germany,Premium SUV,53
+Germany,Sedan Line,131
+France,Standard SUV,198
+France,Long-Range SUV,109
+France,Premium SUV,68
+France,Sedan Line,99
+Netherlands,Standard SUV,121
+Netherlands,Long-Range SUV,96
+Netherlands,Premium SUV,39
+Netherlands,Sedan Line,73
+Norway,Standard SUV,116
+Norway,Long-Range SUV,107
+Norway,Premium SUV,31
+Norway,Sedan Line,55
+Sweden,Standard SUV,81
+Sweden,Long-Range SUV,84
+Sweden,Premium SUV,60
+Sweden,Sedan Line,78
+Switzerland,Standard SUV,94
+Switzerland,Long-Range SUV,77
+Switzerland,Premium SUV,54
+Switzerland,Sedan Line,73
+Austria,Standard SUV,59
+Austria,Long-Range SUV,88
+Austria,Premium SUV,35
+Austria,Sedan Line,80
+Italy,Standard SUV,154
+Italy,Long-Range SUV,96
+Italy,Premium SUV,35
+Italy,Sedan Line,135
+Spain,Standard SUV,186
+Spain,Long-Range SUV,103
+Spain,Premium SUV,34
+Spain,Sedan Line,143
+United Kingdom,Standard SUV,107
+United Kingdom,Long-Range SUV,108
+United Kingdom,Premium SUV,68
+United Kingdom,Sedan Line,108

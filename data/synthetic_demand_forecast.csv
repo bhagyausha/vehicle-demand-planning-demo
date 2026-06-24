@@ -1,0 +1,41 @@
+region,vehicle_model,forecast_demand,confirmed_orders,forecast_confidence,customer_priority,financial_priority,sales_priority
+Germany,Standard SUV,250,95,0.93,1,74,4
+Germany,Long-Range SUV,160,86,0.9,4,82,4
+Germany,Premium SUV,87,33,0.81,1,91,5
+Germany,Sedan Line,176,87,0.83,3,69,2
+France,Standard SUV,195,52,0.92,2,74,4
+France,Long-Range SUV,152,54,0.95,3,82,5
+France,Premium SUV,65,20,0.83,3,91,1
+France,Sedan Line,141,64,0.9,2,69,5
+Netherlands,Standard SUV,128,46,0.83,4,74,1
+Netherlands,Long-Range SUV,109,42,0.77,3,82,4
+Netherlands,Premium SUV,52,25,0.89,1,91,2
+Netherlands,Sedan Line,90,44,0.81,5,69,2
+Norway,Standard SUV,156,45,0.77,5,74,1
+Norway,Long-Range SUV,121,54,0.89,2,82,4
+Norway,Premium SUV,49,20,0.75,2,91,1
+Norway,Sedan Line,94,36,0.86,1,69,4
+Sweden,Standard SUV,128,53,0.85,4,74,2
+Sweden,Long-Range SUV,99,37,0.77,2,82,3
+Sweden,Premium SUV,39,12,0.73,5,91,2
+Sweden,Sedan Line,92,41,0.85,3,69,4
+Switzerland,Standard SUV,118,43,0.92,2,74,1
+Switzerland,Long-Range SUV,88,24,0.89,4,82,3
+Switzerland,Premium SUV,38,15,0.76,3,91,4
+Switzerland,Sedan Line,85,30,0.79,4,69,4
+Austria,Standard SUV,82,22,0.75,2,74,5
+Austria,Long-Range SUV,84,38,0.78,4,82,5
+Austria,Premium SUV,34,15,0.83,4,91,2
+Austria,Sedan Line,64,33,0.83,4,69,2
+Italy,Standard SUV,184,77,0.76,3,74,5
+Italy,Long-Range SUV,145,67,0.82,2,82,4
+Italy,Premium SUV,73,32,0.74,4,91,3
+Italy,Sedan Line,129,51,0.8,4,69,1
+Spain,Standard SUV,189,80,0.76,2,74,5
+Spain,Long-Range SUV,130,46,0.86,2,82,1
+Spain,Premium SUV,50,19,0.91,1,91,1
+Spain,Sedan Line,143,56,0.95,1,69,3
+United Kingdom,Standard SUV,155,51,0.8,3,74,3
+United Kingdom,Long-Range SUV,152,38,0.92,1,82,5
+United Kingdom,Premium SUV,70,29,0.75,4,91,4
+United Kingdom,Sedan Line,141,66,0.9,2,69,1
